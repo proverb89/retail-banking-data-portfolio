@@ -11,6 +11,9 @@ for project, args in (
     ('control-evidence-agent', ['-m', 'unittest', '-v']),
     ('financial-model-monitor', ['-m', 'unittest', '-v']),
     ('research-data-pipeline', ['-m', 'unittest', '-v']),
+    ('causal-intervention-lab', ['-m', 'unittest', '-v']),
+    ('shift-uncertainty-lab', ['-m', 'unittest', '-v']),
+    ('evidence-agent-benchmark', ['-m', 'unittest', '-v']),
 ):
     print(f'\n{project}', flush=True)
     subprocess.run([sys.executable, *args], cwd=home/project, check=True)
